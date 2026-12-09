@@ -1,0 +1,10 @@
+# Health data: never commit workout files
+/data/
+*.fit
+workout-*.json
+workout-*.md
+
+# Build output
+/bin/
+
+.DS_Store
